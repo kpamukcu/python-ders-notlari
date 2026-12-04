@@ -570,3 +570,5 @@ klasor = r"C:\Users\kaan.pamukcu\Desktop\Kaan\python-ders-notlari\olist_dataset"
 
 dosyalar = os.listdir(klasor)
 print(dosyalar)
+
+

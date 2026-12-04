@@ -25,6 +25,7 @@ Başka bir ifadeyle, sayısal veya kategorik verileri görsel bir forma dönüş
 -   plt.scatter(x Ekseni, y Ekseni)  -> Nokta Grafik oluşturur.
 -   plt.bar(x ekseni, y ekseni)     -> Dikey Bar Grafiği Oluşturur
 -   plt.barh(x ekseni, y ekseni)    -> Yatay Bar Grafiği Oluşturur
+-   plt.pie(x, labels=None)   -> Pasta Grafik oluşturur.
 
 Veri görselleştirme nedir? Ne işe Yarar? Hangi Durumlar için veri görselleştirme ihtiyacı duyulur?
 """
@@ -193,3 +194,23 @@ plt.xlabel('Dönüşümler')
 plt.ylabel('Kanallar')
 plt.barh(kanallar,donusumler, color="red", height=0.5)
 plt.show()
+
+
+""" 
+Pie Grafiği (Pasta Grafiği)
+Pie grafiği, bir bütünün parçalarını ve bu parçaların toplam içerisindeki oranlarını göstermek için kullanılan grafik türüdür.
+
+Özellikle yüzdesel dağılımları incelemek için kullanılır.
+
+Örneğin:
+- Web sitesi ziyaretçilerinin trafik kaynaklarına göre dağılımı.
+- Reklam bütçesinin kanallara göre dağılımı.
+- Ürün satışlarının kategorilere göre dağılımı.
+- Müşterilerin yaş gruplarına göre dağılımı.
+- Bir şirketin gelir kaynaklarının dağılımı.
+
+plt.pie(x, labels=None)   -> Pasta Grafik oluşturur.
+x: Her dilimin sayısal değerini belirtir.
+labels: Dilimlerin üzerinde gösterilecek kategori isimlerini belirtir.
+
+"""

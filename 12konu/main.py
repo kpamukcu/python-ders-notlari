@@ -1,7 +1,5 @@
 """ 
 Nesne Tabanlı Programlama OOP
-
-
 """
 
 # Class oluşturuldu. Hiçbir özelliği yok şuan
